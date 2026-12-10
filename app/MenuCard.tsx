@@ -10,7 +10,7 @@ type Props = {
   item: MenuItem;
 };
 
-export default function MenuCard({ item }) {
+export default function MenuCard({ item }: Props) {
   return (
     <div className="card">
       <div className="card-image">
